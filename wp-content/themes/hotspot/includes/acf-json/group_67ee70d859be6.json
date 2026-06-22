@@ -1,0 +1,123 @@
+{
+    "key": "group_67ee70d859be6",
+    "title": "Site Icon Settings",
+    "fields": [
+        {
+            "key": "field_67ee70d9547e1",
+            "label": "Upload SVGs Icons",
+            "name": "upload_svgs_icons",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 1,
+            "rows_per_page": 5,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add SVG",
+            "sub_fields": [
+                {
+                    "key": "field_67ee7147547e2",
+                    "label": "SVG Image",
+                    "name": "svg_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ".svg",
+                    "allow_in_bindings": 0,
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_67ee70d9547e1"
+                },
+                {
+                    "key": "field_67ee7184547e3",
+                    "label": "SVG Unique ID",
+                    "name": "svg_unique_id",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Add unique id for icon name.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "icon-",
+                    "append": "",
+                    "parent_repeater": "field_67ee70d9547e1"
+                },
+                {
+                    "key": "field_67ee71c1547e4",
+                    "label": "Remove Fill Attribute?",
+                    "name": "svg_remove_fill",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "Remove the fill attribute from all path elements in the SVG.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 1,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "",
+                    "ui_off_text": "",
+                    "ui": 1,
+                    "parent_repeater": "field_67ee70d9547e1"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "site-icon-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1781515145
+}

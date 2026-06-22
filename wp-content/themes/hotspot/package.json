@@ -1,0 +1,72 @@
+{
+  "name": "wp-starter-theme",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true,
+  "description": "A starter theme for WordPress with modern JavaScript and CSS tooling.",
+  "type": "module",
+  "scripts": {
+    "watch": "webpack --mode development --watch",
+    "build": "webpack --mode production",
+    "lint:js": "eslint -c config/config.eslint.js sources/**/*.js",
+    "lint:js:fix": "eslint -c config/config.eslint.js sources/**/*.js --fix",
+    "lint:scss": "stylelint -c config/config.stylelint.js sources/**/*.scss",
+    "lint:scss:fix": "stylelint -c config/config.stylelint.js sources/**/*.scss --fix",
+    "lint": "npm run lint:js && npm run lint:scss && npm run phpcs",
+    "lint:fix": "npm run lint:js:fix && npm run lint:scss:fix",
+    "phpcs": "phpcs",
+    "phpcbf": "phpcbf"
+  },
+  "keywords": [
+    "WordPress",
+    "theme",
+    "starter",
+    "webpack",
+    "sass"
+  ],
+  "author": "zwt",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.26.10",
+    "@babel/preset-env": "^7.26.9",
+    "@types/jquery": "^3.5.32",
+    "babel-loader": "^10.0.0",
+    "chokidar": "^4.0.3",
+    "concurrently": "^9.1.2",
+    "cspell": "^8.18.1",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^8.0.0",
+    "eslint": "^9.23.0",
+    "glob": "^11.0.2",
+    "husky": "^8.0.0",
+    "lint-staged": "^15.5.0",
+    "mini-css-extract-plugin": "^2.9.2",
+    "postcss-loader": "^8.1.1",
+    "purgecss-webpack-plugin": "^7.0.2",
+    "sass": "^1.86.3",
+    "sass-loader": "^16.0.5",
+    "stylelint": "^16.18.0",
+    "stylelint-config-clean-order": "^7.0.0",
+    "stylelint-config-standard": "^37.0.0",
+    "stylelint-config-standard-scss": "^14.0.0",
+    "terser-webpack-plugin": "^5.3.14",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-manifest-plugin": "^5.0.1",
+    "webpackbar": "^7.0.0"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^5.0.36",
+    "aos": "^2.3.4",
+    "eslint-webpack-plugin": "^5.0.1",
+    "jquery": "^3.7.1",
+    "swiper": "^12.2.0",
+    "webpack-build-notifier": "^2.0.1"
+  },
+  "overrides": {
+    "shell-quote": "^1.8.4",
+    "uuid": "^11.1.1"
+  }
+}
